@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """ksef_xades.py — XAdES self-signed authentication for the KSeF TEST env.
 
 The KSeF *integration* (test) environment has no web login and no token UI:

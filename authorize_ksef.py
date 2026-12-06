@@ -1,4 +1,6 @@
 #!/usr/bin/env python
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """Bootstrap KSeF authentication.
 
 Exchanges the long-lived KSeF *token* (generated in the Aplikacja Podatnika)

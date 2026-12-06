@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """ksef-mcp — MCP server for Polish KSeF (Krajowy System e-Faktur).
 
 Wraps the KSeF v2 REST API and exposes tools over MCP stdio for querying

@@ -1,4 +1,6 @@
 #!/usr/bin/env python
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """Bootstrap KSeF auth on the TEST/DEMO env via a XAdES self-signed certificate.
 
 The integration environment has no web login and no token UI — you authenticate

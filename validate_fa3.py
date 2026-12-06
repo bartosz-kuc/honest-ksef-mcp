@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """Local FA(3) XSD validation helper (dev/test only — not imported by the MCP)."""
 import os
 

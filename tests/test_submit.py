@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """Offline tests for invoice submission error handling (no network)."""
 
 import importlib.util

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """fa3.py — builder for Polish FA(3) structured-invoice XML (KSeF 2.0).
 
 Produces XML valid against the official schema
