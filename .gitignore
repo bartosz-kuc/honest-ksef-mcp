@@ -1,0 +1,18 @@
+token*.json
+upos/
+.env
+.env.ksef*
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# test self-signed certs
+test-cert.pem
+test-key.pem
+*.pem
+
+# pending invoice (contains bank acct)
+pending-*.json
+.ruff_cache/
