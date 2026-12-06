@@ -36,7 +36,7 @@ def main() -> None:
     try:
         os.chmod(server.TOKEN_PATH, 0o600)
     except OSError:
-        pass
+        pass  # best effort: some filesystems (e.g. Windows) ignore POSIX modes
     print(json.dumps({
         "status": "authenticated",
         "environment_base_url": server.BASE_URL,
