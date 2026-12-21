@@ -1,2 +1,2 @@
-signxml>=5.4.0
+signxml>=5.4.1
 lxml>=6.2.1
